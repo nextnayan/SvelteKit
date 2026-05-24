@@ -118,3 +118,8 @@ bun run preview
 * **`src/routes/+page.server.ts`**: ব্যাকএন্ড লজিক। এখানে ডেটাবেস থেকে ডেটা রিড করার জন্য `load()` ফাংশন এবং ডেটা তৈরি ও ডিলিট করার জন্য `actions` (create, delete) লেখা হয়েছে।
 * **`src/lib/server/db/`**: ডেটাবেস কানেকশন লজিক (`index.ts`) এবং টেবিল স্কিমা ডিজাইন (`schema.ts`) এই ফোল্ডারে রাখা হয়েছে।
 * **`.env`**: এনভায়রনমেন্ট ভেরিয়েবল (যেমন `DATABASE_URL=db.sqlite3`) এখানে সংরক্ষিত আছে।
+
+# git commit -m "first commit"
+# git branch -M main
+# git remote add origin https://github.com/nextnayan/SvelteKit.git
+# git push -u origin main
